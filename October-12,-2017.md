@@ -7,7 +7,7 @@ Present:
 * Conor Sheehan (NL Ireland)
 * Eoin Kilfeather (NL Ireland)
 * Ilya Kreymer (Rhizome)
-* Anna Perricci (Rhizome)
+* Anna Perricci (Rhizome) :star: 
 * Dragan Espenschied (Rhizome)
 * Greg Wiedeman (U Albany)
 * Martin Klein (LANL)
