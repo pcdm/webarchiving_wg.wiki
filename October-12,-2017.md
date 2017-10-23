@@ -43,8 +43,8 @@ Will use Google Docs to comment on drafts. When sharing draft, add link to a Goo
 
 Next steps:
 
-Regular but not too frequent calls
-Nick set up another Doodle poll for next meeting in early to mid December (https://doodle.com/poll/vydfue6fn8zf5inz) 
+Regular but not too frequent calls   
+Nick set up another Doodle poll for next meeting in early to mid December (https://doodle.com/poll/vydfue6fn8zf5inz)   
 Meeting time: proposed to move one hour earlier to 8am PT/11am ET/4pm BST] so better for EU folks
 
 Additionally, this was posted in chat but was not discussed: 
