@@ -49,7 +49,7 @@ Meeting time: proposed to move one hour earlier to 8am PT/11am ET/4pm BST] so be
 
 Additionally, this was posted in chat but was not discussed: 
 
-Web Archiving Metadata Working Group led by OCLC research: http://www.oclc.org/research/themes/research-collections/wam.html
+Web Archiving Metadata Working Group led by OCLC research: http://www.oclc.org/research/themes/research-collections/wam.html   
 "CHARGE: The OCLC Research Library Partnership Web Archiving Metadata Working Group will evaluate existing and emerging approaches to descriptive metadata for archived websites and will recommend best practices to meet user needs and to ensure discoverability and consistency."
 
 Developing Web Archiving Metadata Best Practices to Meet User Needs
