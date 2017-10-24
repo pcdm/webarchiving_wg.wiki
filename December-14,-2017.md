@@ -1,0 +1,20 @@
+## Time/Place
+
+This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join. Here is the info:
+* Time: 11:00pm Eastern Daylight Time US (UTC-4)
+* Call-in info: 
+
+## Facilitator/Notetaker
+
+* Facilitator: 
+* Notetaker: 
+
+## Attendees
+
+* Nick Ruest (York University/Archives Unleashed Project)
+
+## Regrets
+
+
+## Agenda
+
