@@ -7,13 +7,14 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 ## Facilitator/Notetaker
 
 * Facilitator: 
-* Notetaker: 
+* Notetaker: Greg
 
 ## Attendees
 
 * Nick Ruest (York University/Archives Unleashed Project)
 * Anna Perricci (Rhizome/Webrecorder)
 * Julienne Pascoe (Library and Archives Canada/Web Archiving Program)
+* Greg Wiedeman (UAlbany)
 
 ## Regrets
 
