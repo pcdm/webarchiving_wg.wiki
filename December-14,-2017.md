@@ -14,6 +14,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 * Anna Perricci (Rhizome/Webrecorder)
 * Julienne Pascoe (Library and Archives Canada/Web Archiving Program)
 * Greg Wiedeman (UAlbany)
+* Ilya Kreymer (Rhizome/Webrecorder)
 
 ## Regrets
 
