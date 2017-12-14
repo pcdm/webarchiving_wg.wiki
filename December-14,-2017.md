@@ -72,6 +72,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 	* Ilya asked about Partner Data API, Greg said he would add link to some documentation
 	* [Some basic Archive-It Partner Data API examples](https://github.com/UAlbanyArchives/describingWebArchives#examples-1)
 	* Greg will try and pull some JSON examples for the data that requires a login and make them available
+	* (Partner Data API Sample here)[https://github.com/pcdm/webarchiving_wg/tree/master/partnerDataAPI]
 
 ### Next Steps
 
