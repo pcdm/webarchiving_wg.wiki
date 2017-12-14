@@ -20,3 +20,6 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Agenda
 
+* Discuss very preliminary draft PCDM web archive model: https://docs.google.com/a/rhizome.org/document/d/1ueJm4fGZcHAYLs8MxFC53XtikMrNGpUO3kov5nXDZwA/edit?usp=sharing
+* Discuss UAlbany use cases (https://github.com/pcdm/webarchiving_wg/blob/master/ualbanyUseCase.md)
+* Discuss other use cases?
