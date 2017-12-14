@@ -6,7 +6,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Facilitator/Notetaker
 
-* Facilitator: 
+* Facilitator: Anna
 * Notetaker: Greg
 
 ## Attendees
