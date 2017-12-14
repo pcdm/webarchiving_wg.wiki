@@ -24,3 +24,5 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 * Discuss very preliminary draft PCDM web archive model: https://docs.google.com/a/rhizome.org/document/d/1ueJm4fGZcHAYLs8MxFC53XtikMrNGpUO3kov5nXDZwA/edit?usp=sharing
 * Discuss UAlbany use cases (https://github.com/pcdm/webarchiving_wg/blob/master/ualbanyUseCase.md)
 * Discuss other use cases?
+* [Some basic Archive-It Partner Data API examples](https://github.com/UAlbanyArchives/describingWebArchives#examples-1)
+	* Greg will try and pull some JSON examples for the data that requires a login and make them available
