@@ -19,7 +19,7 @@ Or Telephone:
 ## Agenda
 
 * Data model draft with visualization(s) (Martin & Ilya)
-* Cobweb project information sharing
+* Information sharing about the data model being developed by the [Cobweb project](https://www.cdlib.org/services/cobweb/) (Kathryn)
 
 ### Next Steps
 
