@@ -18,7 +18,7 @@ Or Telephone:
 
 ## Agenda
 
-* Data model draft with visualization(s) (Martin & Ilya)
+* Data model drafts with visualizations: [1](https://docs.google.com/drawings/d/1YiY-tQ4HnNVf-fU-cX50OdWX1xwdImji4Cl63LBS9gM/edit?usp=sharing) and [2](https://docs.google.com/drawings/d/1qQRTelC4XOL-rrzvz3iNZ81y3DBDvYnm5e5xOE9QEsU/edit?usp=sharing) (Martin & Ilya)
 * Information sharing about the data model being developed by the [Cobweb project](https://www.cdlib.org/services/cobweb/) (Kathryn)
 
 ### Next Steps
