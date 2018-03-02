@@ -12,8 +12,8 @@ Or Telephone:
 
 ## Facilitator/Notetaker
 
-* Facilitator: 
-* Notetaker: 
+* Facilitator: Anna Perricci
+* Notetaker: Dragan Espenschied
 
 
 ## Agenda
