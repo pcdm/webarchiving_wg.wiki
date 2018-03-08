@@ -77,4 +77,4 @@ Group decides on next call to happen in early April (note this scheduling will b
 
 ### Next Steps
 
-Review current working copy: 
+Review, comment on current working draft: https://docs.google.com/drawings/d/1DG1CkydS8LvRFLnAULYK0BCNh1J4ZBothqUD2WBKd20/edit
