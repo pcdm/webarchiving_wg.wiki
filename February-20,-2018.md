@@ -77,4 +77,4 @@ Group decides on next call to happen in early April (note this scheduling will b
 
 ### Next Steps
 
-Review 
+Review current working copy: 
