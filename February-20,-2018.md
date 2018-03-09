@@ -25,13 +25,13 @@ Or Telephone:
 ## Notes
 
 Participants:
-•Dragan Espenschied (Rhizome/Webrecorder)
-•	Martin Klein (Los Alamos National Labratory)
-•	Ilya Kreymer (Rhizome/Webrecorder)
-•	Charlotte Nunes (Lafayette College)
-•	Anna Perricci (Rhizome/Webrecorder)
-•	Kathryn Stine (CDL/Cobweb)
-•	Joshua Westgard (U Maryland)
+* Dragan Espenschied (Rhizome/Webrecorder)
+* Martin Klein (Los Alamos National Labratory)
+* Ilya Kreymer (Rhizome/Webrecorder)
+* Charlotte Nunes (Lafayette College)
+* Anna Perricci (Rhizome/Webrecorder)
+* Kathryn Stine (CDL/Cobweb)
+* Joshua Westgard (U Maryland)
 
 Martin converted Ilya's description into a diagram—see google drawing:
 https://docs.google.com/drawings/d/1YiY-tQ4HnNVf-fU-cX50OdWX1xwdImji4Cl63LBS9gM/edit
