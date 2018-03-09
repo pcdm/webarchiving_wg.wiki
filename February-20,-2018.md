@@ -25,7 +25,7 @@ Or Telephone:
 ## Notes
 
 Participants:
-•	Dragan Espenschied (Rhizome/Webrecorder)
+•Dragan Espenschied (Rhizome/Webrecorder)
 •	Martin Klein (Los Alamos National Labratory)
 •	Ilya Kreymer (Rhizome/Webrecorder)
 •	Charlotte Nunes (Lafayette College)
